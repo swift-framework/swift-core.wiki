@@ -9,6 +9,8 @@ Duplicate or rename `config.example.json` to `config.json` to get started, then 
 * `db_name` : Name of the database.
 * `db_username` : The username to your MySQL database (Not the username to log into swift-core).
 * `db_password` : The password to your MySQL database login.
+* `db_connectionLimit` : The number of connections the DB can handle at one time. This is different depending on all systems so you'll need to figure out what your limit is or how much your server can handle. Enable db_debug if you believe your connections are hitting their limits.
+* `db_debug` : Enables a debug feature and will output current connection info while your server runs.
 * `startingMoney` : The amount of money a player will be given when they register.
 * `startingHealth` : The amount of health given when they register.
 * `startingArmour` : The amount of armour given when they register.
