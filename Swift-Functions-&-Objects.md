@@ -8,7 +8,7 @@ Global Objects
 - `swift.utility` - Useful functions
 
 Functions
-- `swift.db.handle.query(queryString, callback);` - Sends a query to the server.
+- `swift.db.query(queryString, callback);` - Sends a query to the server.
 - `swift.time.getTime();` - Returns the current time (hour:minute:second).
 - `swift.time.getFullDateTime();` - Returns a full date and time string (day/month/year hour:minute:second)
 - `swift.utility.findPlayer(name/id);` - Returns the player if they're currently online.
