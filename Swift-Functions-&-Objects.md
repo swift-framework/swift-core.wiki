@@ -16,6 +16,3 @@ Functions
 Player Extensions
 - `player.getMoney();` - Gets the players money
 - `player.setMoney(amount)` - Sets the amount of money on the player
-
-Events
-- `swift:onPlayerLogin` - When the player successfully logs in
